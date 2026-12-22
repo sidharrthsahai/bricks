@@ -135,6 +135,7 @@
     {
       "company": "JP Morgan Chase & Co",
       "logo": "/logos/jpmc.jpg",
+      "logoFull": true,
       "role": "Senior Frontend Engineer",
       "period": "Sep 2022 — Sep 2024",
       "summary": "Built the Data Explorer, Data Manager and Metadata UI for the Fusion platform with React, Next.js and RxJS, working closely with UX in Figma and mentoring interns."
@@ -148,7 +149,8 @@
     },
     {
       "company": "Evocco",
-      "logo": "",
+      "logo": "/logos/evocco.png",
+      "logoFull": true,
       "role": "App Development Intern",
       "period": "May 2021 — Aug 2021",
       "summary": "Built the Evocco mobile app UI with React Native and Firebase, and designed wireframes for iOS and Android."

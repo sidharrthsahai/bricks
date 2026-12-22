@@ -11,14 +11,14 @@ function initials(name) {
     .join('');
 }
 
-function Logo({ src, name }) {
+function Logo({ src, name, full }) {
   const [failed, setFailed] = useState(false);
 
   if (!src || failed) {
     return <span className="logo-tile logo-tile--mono" aria-hidden>{initials(name)}</span>;
   }
   return (
-    <span className="logo-tile">
+    <span className={`logo-tile ${full ? 'logo-tile--full' : ''}`}>
       <img src={src} alt={`${name} logo`} loading="lazy" onError={() => setFailed(true)} />
     </span>
   );
@@ -33,7 +33,7 @@ export default function Experience({ items }) {
           <Reveal as="li" key={item.company + i} delay={i * 0.08} className="timeline-item">
             <span className="mono timeline-period">{item.period}</span>
             <div className="timeline-main">
-              <Logo src={item.logo} name={item.company} />
+              <Logo src={item.logo} name={item.company} full={item.logoFull} />
               <div>
                 <h3>{item.role} <span className="at">@ {item.company}</span></h3>
                 <p>{item.summary}</p>
