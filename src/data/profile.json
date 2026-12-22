@@ -1,0 +1,204 @@
+{
+  "name": "Sidharrth Sahai",
+  "initials": "SS",
+  "role": "Senior UI Engineer",
+  "tagline": "I craft fast, scalable and beautifully detailed interfaces for AI and enterprise products, currently shaping Watson Assistant and Watson Orchestrate at IBM.",
+  "location": "Dublin, Ireland",
+  "availability": "Currently building AI products at IBM",
+  "email": "sidharrthsahai9@gmail.com",
+  "resumeUrl": "#",
+  "formspreeId": "",
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/sidharrthsahai"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/your-handle"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:sidharrthsahai9@gmail.com"
+    }
+  ],
+  "about": [
+    "I'm a front-end engineer who loves the space where design meets engineering. Over the last several years I've built interfaces for IBM, JP Morgan Chase and Accenture, from LLM-powered assistants to large-scale financial data platforms.",
+    "I care about clean architecture, well-tested code and design systems that scale. I've led a Carbon 10 → 11 migration, mentored junior engineers and shipped CI/CD pipelines that keep teams moving. I hold an MSc in Computer Science from University College Dublin. Away from the keyboard you'll find me on a tennis court, designing in Photoshop, or travelling."
+  ],
+  "stats": [
+    {
+      "value": "6+",
+      "label": "Years engineering"
+    },
+    {
+      "value": "4",
+      "label": "Companies shipped for"
+    },
+    {
+      "value": "MSc",
+      "label": "Computer Science, UCD"
+    }
+  ],
+  "projects": [
+    {
+      "title": "Watson Assistant & Orchestrate",
+      "description": "Leading development of IBM's LLM-powered Watson Assistant and Watson Orchestrate web apps: high-performance React + TypeScript front ends with a Redux store built for scale.",
+      "tags": [
+        "React",
+        "TypeScript",
+        "Redux",
+        "LLM",
+        "SASS"
+      ],
+      "link": "",
+      "repo": "",
+      "featured": true
+    },
+    {
+      "title": "Fusion at JP Morgan",
+      "description": "Built core pieces of the Fusion data platform (Data Explorer, Data Manager and Metadata UI) with RxJS-driven global state.",
+      "tags": [
+        "React",
+        "Next.js",
+        "RxJS",
+        "TypeScript"
+      ],
+      "link": "",
+      "repo": ""
+    },
+    {
+      "title": "Carbon 10 → 11 Migration",
+      "description": "Led the migration of Watson's UI to Carbon 11, modernising IBM's design system across the product.",
+      "tags": [
+        "Carbon",
+        "Design Systems",
+        "SASS"
+      ],
+      "link": "",
+      "repo": ""
+    },
+    {
+      "title": "Watson Health Design System",
+      "description": "Engineered custom accessible components (radio buttons, tooltips, checkboxes) from scratch for the Watson Health design system.",
+      "tags": [
+        "React",
+        "JavaScript",
+        "Material UI"
+      ],
+      "link": "",
+      "repo": ""
+    },
+    {
+      "title": "Evocco App",
+      "description": "Cross-platform mobile UI for Evocco built with React Native and Firebase, from low-fidelity wireframes to iOS and Android screens.",
+      "tags": [
+        "React Native",
+        "Firebase",
+        "Figma"
+      ],
+      "link": "",
+      "repo": ""
+    },
+    {
+      "title": "Course Manager",
+      "description": "Full-stack app to post and manage courses: React front end, Spring Boot REST APIs and Hibernate JPA over MySQL.",
+      "tags": [
+        "React",
+        "Spring Boot",
+        "MySQL"
+      ],
+      "link": "",
+      "repo": "https://github.com/sidharrthsahai"
+    },
+    {
+      "title": "Carbon Impact Index",
+      "description": "Enter a list of food products and get back a carbon-impact rating for each, powered by an external API via Axios.",
+      "tags": [
+        "React",
+        "Axios",
+        "REST APIs"
+      ],
+      "link": "",
+      "repo": "https://github.com/sidharrthsahai",
+      "featured": true
+    }
+  ],
+  "experience": [
+    {
+      "company": "IBM",
+      "logo": "/logos/ibm.svg",
+      "role": "Senior UI Engineer",
+      "period": "Sep 2024 — Present",
+      "summary": "Leading the Watson Assistant and Watson Orchestrate web apps on an LLM-powered stack. Led the Carbon 10 → 11 migration, built CI/CD with GitHub Actions and Jenkins, and mentor junior UI engineers."
+    },
+    {
+      "company": "JP Morgan Chase & Co",
+      "logo": "/logos/jpmc.jpg",
+      "role": "Senior Frontend Engineer",
+      "period": "Sep 2022 — Sep 2024",
+      "summary": "Built the Data Explorer, Data Manager and Metadata UI for the Fusion platform with React, Next.js and RxJS, working closely with UX in Figma and mentoring interns."
+    },
+    {
+      "company": "IBM",
+      "logo": "/logos/ibm.svg",
+      "role": "Software Developer (Intern)",
+      "period": "Jan 2022 — Sep 2022",
+      "summary": "Developed the Watson Health design system and web app, engineering custom UI components from scratch in React."
+    },
+    {
+      "company": "Evocco",
+      "logo": "",
+      "role": "App Development Intern",
+      "period": "May 2021 — Aug 2021",
+      "summary": "Built the Evocco mobile app UI with React Native and Firebase, and designed wireframes for iOS and Android."
+    },
+    {
+      "company": "University College Dublin",
+      "logo": "/logos/ucd.png",
+      "role": "MSc Computer Science",
+      "period": "2020 — 2021",
+      "summary": "Advanced algorithms, machine learning and data science with Python, cloud computing, and user-centred UX/UI design."
+    },
+    {
+      "company": "Accenture",
+      "logo": "/logos/accenture.svg",
+      "role": "Associate Software Engineer",
+      "period": "Nov 2017 — Jul 2019",
+      "summary": "Delivered client web apps with React, Redux and TypeScript, and built RESTful integrations across AWS S3, SAP and Salesforce on Dell Boomi, plus Spring Boot APIs."
+    },
+    {
+      "company": "RCOEM Nagpur",
+      "logo": "/logos/rcoem.png",
+      "role": "B.E. Information Technology",
+      "period": "2013 — 2017",
+      "summary": "Technical Head of the IT branch, Design & Layout Head for the COLOSSEUM IT fest, and Student Representative."
+    }
+  ],
+  "skills": [
+    "React",
+    "TypeScript",
+    "JavaScript",
+    "Next.js",
+    "Redux",
+    "RxJS",
+    "Node.js",
+    "SASS",
+    "Carbon Design",
+    "Jest",
+    "React Testing Library",
+    "React Native",
+    "Java",
+    "Spring Boot",
+    "Python",
+    "MySQL",
+    "Firebase",
+    "AWS",
+    "IBM Cloud",
+    "GitHub Actions",
+    "Jenkins",
+    "Figma",
+    "Photoshop",
+    "Dell Boomi"
+  ]
+}
